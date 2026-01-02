@@ -1,0 +1,1 @@
+([('main', '/Users/rodrigomascher/identificador/dist/main', 'EXECUTABLE')],)
